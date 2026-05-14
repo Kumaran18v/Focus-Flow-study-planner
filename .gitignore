@@ -1,12 +1,8 @@
 *.iml
 .gradle
+.gradle-user/
 /local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+/.idea/
 .DS_Store
 /build
 /captures
@@ -17,3 +13,7 @@ local.properties
 
 # app module
 app/build/
+
+# Design artifacts
+stitch_focusflow_ui_design/
+stitch_focusflow_ui_design.zip
